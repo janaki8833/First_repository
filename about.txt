@@ -1,0 +1,3 @@
+name:janaki Devarakonda
+course:Bsc-Ds
+learning:learned work both development and testing in the same platform
